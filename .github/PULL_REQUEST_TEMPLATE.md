@@ -1,8 +1,8 @@
-# Task
+# 📌 Task
 
 <!-- Nome da task no trello -->
 
-## Descrição
+## 📋 Descrição
 
 <!-- Explique brevemente o que foi alterado e por quê. -->
 
@@ -15,10 +15,10 @@
 - [ ] Testes 🧪
 - [ ] Outro 💭
 
-## Como testar 
+## 🔎 Como testar 
 
 <!-- 1 - Inicie a aplicação... -->
 
-## Notas 
+## ✍ Notas 
 
 <!-- Algo a pontuar -->
