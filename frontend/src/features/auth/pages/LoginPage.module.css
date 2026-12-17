@@ -1,0 +1,109 @@
+.screen {
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: 1fr minmax(300px, 450px) 1fr;
+    grid-template-rows: auto 1fr auto;
+    align-items: center;
+    gap: 28px;
+    padding: clamp(24px, 6vw, 84px);
+    background: var(--cor-marrom-cacau);
+    color: var(--cor-creme-baunilha);
+}
+
+.brand {
+    display: flex;
+    grid-column: 1 / -1;
+    align-items: center;
+    gap: 13px;
+    font-family: var(--fonte-titulos);
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.05;
+}
+
+.brandMark {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--cor-amarelo-dourado);
+    color: var(--cor-marrom-cacau);
+    font-family: var(--fonte-texto);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.panel {
+    grid-column: 2;
+    padding: clamp(28px, 5vw, 48px);
+    border-radius: 14px;
+    background: var(--cor-creme-baunilha);
+    color: var(--cor-marrom-cacau);
+}
+
+.kicker {
+    margin: 0 0 15px;
+    color: var(--cor-vermelho-telha);
+    font-size: 0.86rem;
+    font-weight: 700;
+}
+
+.panel h1 {
+    margin: 0;
+    font-family: var(--fonte-titulos);
+    font-size: clamp(2.4rem, 5vw, 3.4rem);
+    font-weight: 500;
+    line-height: 1.03;
+}
+
+.description {
+    margin: 18px 0 30px;
+    color: #63564c;
+    line-height: 1.55;
+}
+
+.form {
+    display: grid;
+    gap: 18px;
+}
+
+.form label {
+    display: grid;
+    gap: 7px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.form input {
+    min-height: 46px;
+    padding: 10px 12px;
+    border: 1px solid #cfc1aa;
+    border-radius: 7px;
+    background: #fffdf8;
+    color: var(--cor-marrom-cacau);
+}
+
+.error {
+    margin: 0;
+    color: #8c2119;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 650px) {
+    .screen {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto 1fr auto;
+        align-content: center;
+        padding: 24px;
+    }
+
+    .panel {
+        grid-column: 1;
+        width: 100%;
+    }
+
+    .footer {
+        grid-column: 1;
+    }
+}
