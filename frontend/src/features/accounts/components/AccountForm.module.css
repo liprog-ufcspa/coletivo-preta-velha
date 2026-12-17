@@ -1,0 +1,45 @@
+.form {
+    display: grid;
+    gap: 17px;
+}
+.form label {
+    display: grid;
+    gap: 7px;
+    color: var(--cor-marrom-cacau);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.form input,
+.form select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 11px;
+    border: 1px solid #cfc3b1;
+    border-radius: 7px;
+    background: #fff;
+    color: var(--cor-marrom-cacau);
+}
+.form small {
+    color: var(--cor-texto-suave);
+    font-weight: 400;
+    line-height: 1.45;
+}
+.actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    padding-top: 6px;
+}
+.error {
+    margin: 0;
+    color: var(--cor-perigo);
+    font-size: 0.88rem;
+}
+@media (max-width: 520px) {
+    .actions {
+        flex-direction: column-reverse;
+    }
+    .actions button {
+        width: 100%;
+    }
+}

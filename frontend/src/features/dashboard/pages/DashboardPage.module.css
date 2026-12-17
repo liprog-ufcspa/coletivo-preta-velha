@@ -1,0 +1,117 @@
+.page {
+    display: grid;
+    gap: 30px;
+}
+
+.heading {
+    padding: 6px 0 7px;
+}
+
+.heading h1 {
+    margin: 0;
+    font-family: var(--fonte-titulos);
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    font-weight: 500;
+    line-height: 1.05;
+}
+
+.heading > p:last-child {
+    margin: 12px 0 0;
+    color: var(--cor-texto-suave);
+    line-height: 1.5;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.metric {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 8px;
+    padding: 22px;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-card);
+    background: var(--cor-superficie);
+}
+
+.label {
+    color: var(--cor-texto-suave);
+    font-size: 0.88rem;
+}
+
+.metric strong {
+    grid-column: 1;
+    grid-row: 2;
+    font-family: var(--fonte-titulos);
+    font-size: 2.6rem;
+    font-weight: 500;
+}
+
+.metric a {
+    grid-column: 1 / -1;
+    margin-top: 8px;
+    color: var(--cor-vermelho-telha);
+    font-size: 0.86rem;
+    font-weight: 600;
+}
+
+.metric a:hover {
+    text-decoration: underline;
+}
+
+.welcome {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 25px;
+    border-radius: var(--raio-card);
+    background: var(--cor-marrom-cacau);
+    color: var(--cor-creme-baunilha);
+}
+
+.seal {
+    display: grid;
+    width: 58px;
+    height: 58px;
+    flex: 0 0 auto;
+    place-items: center;
+    border: 1px solid #c49632;
+    border-radius: 50%;
+    color: var(--cor-amarelo-dourado);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.welcome h2 {
+    margin: 0;
+    font-family: var(--fonte-titulos);
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.welcome p {
+    max-width: 620px;
+    margin: 8px 0 0;
+    color: #ead8c3;
+    line-height: 1.55;
+}
+
+.error {
+    margin: 0;
+    color: var(--cor-perigo);
+}
+
+@media (max-width: 600px) {
+    .metrics {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
